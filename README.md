@@ -58,8 +58,8 @@ Connectify/
 bash
 Copy
 Edit
-git clone https://github.com/yourusername/linkedin-clone.git
-cd linkedin-clone
+git clone 
+cd Connecify
 
 
 2. Start Server
